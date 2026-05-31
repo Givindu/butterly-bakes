@@ -32,19 +32,6 @@ export function Hero() {
       <Sparkle className="absolute left-[8%] top-44 hidden size-8 animate-wiggle md:block" />
       <ChocoBall className="absolute left-[42%] top-24 hidden size-10 animate-float-mid md:block" />
 
-      <div className="absolute -left-48 -top-16 z-50 h-60 w-88 overflow-hidden md:-left-48 md:-top-14 md:h-68 md:w-[46rem]">
-        <div className="relative h-full w-full">
-          <Image
-            src="/butterly-bakes-logo.svg"
-            alt="Butterly Bakes"
-            fill
-            className="object-contain"
-            sizes="(min-width: 768px) 40rem, 24rem"
-            priority
-          />
-        </div>
-      </div>
-
       <ChocoScatter
         items={[
           { type: 'chunk', className: 'left-[4%] top-[55%] size-9', anim: 'animate-drift' },

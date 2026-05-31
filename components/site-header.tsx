@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { useEffect, useState } from 'react'
 import { Menu, X, MessageCircle } from 'lucide-react'
 import { cn } from '@/lib/utils'
@@ -35,8 +36,22 @@ export function SiteHeader() {
         scrolled ? 'py-2' : 'py-4',
       )}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4">
-        <div className="flex items-center gap-2">
+      <div className="mx-auto flex max-w-7xl items-start justify-between gap-4 px-4">
+        <div className="flex min-w-0 items-center">
+          <a
+            href="#top"
+            className="block w-48 shrink-0 sm:w-52 lg:w-60"
+            aria-label={site.name}
+          >
+            <Image
+              src="/butterly-bakes-logo-cropped.svg"
+              alt=""
+              width={1000}
+              height={620}
+              className="block h-auto w-full"
+              priority
+            />
+          </a>
           <span className="sr-only">{site.name}</span>
         </div>
 
